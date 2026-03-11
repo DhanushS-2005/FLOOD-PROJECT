@@ -1,3 +1,5 @@
+// script.js
+
 let map = null;
 let overlayLayer = null;
 

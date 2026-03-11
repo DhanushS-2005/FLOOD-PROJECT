@@ -1,0 +1,11 @@
+flask
+numpy
+opencv-python
+pillow
+matplotlib
+torch
+torchvision
+tqdm
+scikit-image
+geemap
+earthengine-api
