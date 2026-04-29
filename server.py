@@ -1,3 +1,5 @@
+# server.py 
+
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
@@ -26,12 +28,13 @@ Image.MAX_IMAGE_PIXELS = None
 # ----------------------------
 
 REGION_FILES = {
-    "Assam (Silchar)":      {"pre": "Assam_Pre.tif",   "post": "Assam_Post.tif",   "coords": [24.83, 92.78]},
-    "Kerala (Kuttanad)":    {"pre": "Kerala_Pre.tif",  "post": "Kerala_Post.tif",  "coords": [9.42, 76.46]},
-    "Maharashtra (Mumbai)": {"pre": "Mumbai_Pre.tif",  "post": "Mumbai_Post.tif",  "coords": [19.07, 72.87]},
-    "Delhi (Yamuna)":       {"pre": "Delhi_Pre.tif",   "post": "Delhi_Post.tif",   "coords": [28.66, 77.22]},
-    "Tamil Nadu (Chennai)": {"pre": "Chennai_Pre.tif", "post": "Chennai_Post.tif", "coords": [13.08, 80.27]},
-    "Bihar (Kosi River)":   {"pre": "Bihar_Pre.tif",   "post": "Bihar_Post.tif",   "coords": [25.54, 87.13]}
+    "Assam":      {"pre": "Assam_Pre.tif",   "post": "Assam_Post.tif",   "coords": [24.83, 92.78]},
+    "Kerala":    {"pre": "Kerala_Pre.tif",  "post": "Kerala_Post.tif",  "coords": [9.42, 76.46]},
+    "Delhi":       {"pre": "Delhi_Pre.tif",   "post": "Delhi_Post.tif",   "coords": [28.66, 77.22]},
+    "Mumbai":       {"pre": "Mumbai_Pre.tif",   "post": "Mumbai_Post.tif",   "coords": [19.12, 72.98]},
+    "Chennai": {"pre": "Chennai_2021_Pre.tif", "post": "Chennai_2021_Post.tif", "coords": [12.90, 80.08]},
+    "Bihar":   {"pre": "Bihar_Pre.tif",   "post": "Bihar_Post.tif",   "coords": [25.54, 87.13]},
+    "Nagapattinam":   {"pre": "Nagapattinam_Pre.tif",   "post": "Nagapattinam_Post.tif",   "coords": [10.60, 79.70]}
 }
 
 

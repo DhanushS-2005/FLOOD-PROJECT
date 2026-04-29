@@ -1,4 +1,4 @@
-# data_loader.py
+# src/data_loader.py
 
 import os
 from torch.utils.data import Dataset
